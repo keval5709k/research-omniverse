@@ -1,0 +1,18 @@
+{
+  "channel_backend": "local_lightweight",
+  "total_steps": 3,
+  "mean_pos_error_m": 0.0007337167924994985,
+  "rmse_pos_error_m": 0.0008297928663952828,
+  "los_mean_pos_error_m": 0.0007337167924994985,
+  "nlos_mean_pos_error_m": null,
+  "mean_comm_snr_db": 31.77557273253907,
+  "packet_success_rate_pct": 100.0,
+  "los_steps": 3,
+  "nlos_steps": 0,
+  "generated_files": [
+    "results/simulation_metrics.csv",
+    "results/actual_vs_estimated_position.png",
+    "results/snr_vs_distance.png",
+    "results/position_error_over_time.png"
+  ]
+}

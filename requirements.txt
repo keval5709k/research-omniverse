@@ -1,0 +1,12 @@
+# Core dependencies (runnable locally on macOS Apple Silicon, Linux, or Windows)
+numpy>=1.26.0
+scipy>=1.12.0
+matplotlib>=3.8.0
+pillow>=10.0.0
+
+# Optional: NVIDIA Sionna 2.x backend (requires Python 3.11-3.12, PyTorch >=2.9, and LLVM for sionna-rt)
+# Install on compatible environment:
+# pip install torch>=2.9.0 sionna>=2.0.0
+
+# Optional: NVIDIA Isaac Sim (requires Ubuntu 22.04/24.04 x64 or Windows 11 with NVIDIA RTX GPU >=16GB VRAM)
+# Run simulation/isaac_sim_app.py using Isaac Sim's bundled Python (./python.sh)
